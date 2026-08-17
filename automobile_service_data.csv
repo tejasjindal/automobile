@@ -1,0 +1,11 @@
+﻿RegistrationNo,CustomerName,Company,Model,Year,MileageKM,PreviousRepairs,MonthsSinceService,EngineWarning,ServiceCost
+DL 01 AB 1234,Rohan Agarwal,BMW,M340i,2023,18500,1,7,No,18500
+MH 02 CD 5678,Kunal Jindal,Ford,Mustang Shelby GT500,2022,24000,1,9,No,22000
+HR 26 EF 9012,Arjun Bansal,Nissan,GT-R,2020,42000,3,14,Yes,36500
+KA 03 GH 4567,Yash Goel,Porsche,911 GT3 RS,2024,9000,0,5,No,15000
+DL 04 JK 7890,Aditya Singhal,Ferrari,488 Spider,2019,31000,2,11,No,32000
+UP 16 LM 2345,Rishabh Goyal,Lamborghini,Huracán,2021,17000,1,8,No,28000
+RJ 14 NP 6789,Anmol Mittal,Lamborghini,Aventador,2018,56000,4,19,Yes,45000
+PB 10 QR 3456,Varun Gupta,McLaren,720S,2020,29000,2,13,No,30000
+GJ 01 ST 8901,Harsh Agarwal,Audi,R8 V10,2019,47000,3,16,Yes,34000
+DL 08 UV 4567,Shivam Jindal,Mercedes-Benz,AMG GT,2022,21000,1,10,No,24000

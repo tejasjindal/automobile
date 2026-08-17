@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automobile Service Station</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside><div class="brand"><b>AS</b><span>AutoCare<br><small>Service Station</small></span></div>
+<nav>
+<button class="active" data-page="home">⌂ Dashboard</button>
+<button data-page="vehicles">🚗 All Vehicles</button><button data-page="search">🔎 Search</button>
+<button data-page="add">＋ Add Vehicle</button><button data-page="ai">🤖 AI Analysis</button>
+<button data-page="graphs">📊 Graphs</button><button data-page="summary">📋 Summary</button>
+</nav><label class="load">📁 Load CSV<input id="csv" type="file" accept=".csv"></label>
+<button id="reset" class="reset">↻ Reset Dataset</button></aside>
+<main><header><div><small>AUTOMOBILE SERVICE STATION</small><h1 id="title">Smart Service Dashboard</h1></div><span class="ready">● System Ready</span></header>
+
+<section id="home" class="page active"><div class="hero"><div><small>SMART VEHICLE MANAGEMENT</small><h2>Service smarter.<br>Drive better.</h2><p>Manage vehicles, analyse service data and predict maintenance priority.</p><button class="primary" data-open="vehicles">View Vehicles →</button></div><div class="car">🏎️</div></div>
+<div class="cards"><div><small>Total Vehicles</small><b id="total">0</b></div><div><small>High Priority</small><b id="high">0</b></div><div><small>Medium Priority</small><b id="medium">0</b></div><div><small>Total Service Cost</small><b id="cost">₹0</b></div></div>
+<div class="panel"><h3>Recent Vehicles</h3><div id="recent"></div></div></section>
+
+<section id="vehicles" class="page"><div class="head"><div><small>OPTION 1</small><h2>All Vehicle Records</h2></div><button class="primary" data-open="add">＋ Add Vehicle</button></div>
+<div class="panel table"><table><thead><tr><th>Registration</th><th>Customer</th><th>Vehicle</th><th>Year</th><th>Mileage</th><th>Priority</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></section>
+
+<section id="search" class="page"><div class="head"><div><small>OPTIONS 6 & 7</small><h2>Search Records</h2></div></div><div class="searchgrid">
+<div class="panel"><h3>Registration Number</h3><input id="regq" placeholder="DL 01 AB 1234"><button class="primary full" onclick="searchBy('reg')">Search</button></div>
+<div class="panel"><h3>Customer Name</h3><input id="nameq" placeholder="Rohan Agarwal"><button class="primary full" onclick="searchBy('name')">Search</button></div></div><div id="result"></div></section>
+
+<section id="add" class="page"><div class="head"><div><small>OPTION 2</small><h2>Add Vehicle Record</h2></div></div><div class="panel"><div class="form">
+<label>Registration<input id="r"></label><label>Customer Name<input id="n"></label><label>Company<input id="c"></label><label>Model<input id="m"></label>
+<label>Year<input id="y" type="number"></label><label>Mileage KM<input id="mi" type="number"></label><label>Previous Repairs<input id="rep" type="number"></label><label>Months Since Service<input id="mon" type="number"></label>
+<label>Engine Warning<select id="warn"><option>No</option><option>Yes</option></select></label><label>Service Cost<input id="sc" type="number"></label></div>
+<button class="primary" onclick="addVehicle()">Add Vehicle</button><p id="msg"></p></div></section>
+
+<section id="ai" class="page"><div class="head"><div><small>OPTION 8</small><h2>AI Service Priority</h2><p>Priority uses mileage, repairs, months since service and engine warning.</p></div></div>
+<div class="panel table"><table><thead><tr><th>Vehicle</th><th>Mileage</th><th>Repairs</th><th>Months</th><th>Warning</th><th>Priority</th></tr></thead><tbody id="airows"></tbody></table></div></section>
+
+<section id="graphs" class="page"><div class="head"><div><small>OPTIONS 9 & 10</small><h2>Statistical Graphs</h2></div></div><div class="graphgrid"><div class="panel"><h3>Service Cost</h3><canvas id="costchart"></canvas></div><div class="panel"><h3>Vehicle Mileage</h3><canvas id="milechart"></canvas></div></div></section>
+
+<section id="summary" class="page"><div class="head"><div><small>OPTION 11</small><h2>Priority Summary</h2></div></div><div class="summary"><div><span>HIGH</span><b id="sh">0</b></div><div><span>MEDIUM</span><b id="sm">0</b></div><div><span>LOW</span><b id="sl">0</b></div></div><div class="panel"><h3>Interpretation</h3><p>High priority vehicles should be considered for earlier inspection. Medium priority vehicles may need attention soon, while low priority vehicles have fewer immediate service indicators.</p></div></section>
+<footer>Automobile Service Station • Standalone HTML/CSS/JavaScript project</footer></main>
+<script src="script.js"></script></body></html>
